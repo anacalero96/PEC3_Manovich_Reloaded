@@ -79,8 +79,6 @@ Esta experiencia me ayudó a entender la hibridación que plantea Manovich (2013
 - Google Arts & Culture. (2020). [Crea tu propia canción festiva con Blob Opera](https://blog.google/intl/es-419/noticias-de-la-empresa/iniciativas/crea-tu-propia-cancion-festiva-con-blob/).
 - Google Arts & Culture. (2021). [The Blob Opera world tour starts at Google I/O](https://blog.google/company-news/outreach-and-initiatives/arts-culture/story-behind-blob-opera-world-tour/).
 - iNaturalist. (s. f.). [Seek by iNaturalist](https://www.inaturalist.org/pages/seek_app).
-- OpenAI. (2026). [ChatGPT](https://chatgpt.com/) [herramienta de inteligencia artificial generativa].
-- OpenAI. (2026). [Codex](https://openai.com/codex/) [asistente de inteligencia artificial].
 
 Las tres grabaciones enlazadas corresponden a mis propias pruebas con Blob Opera.
 
@@ -89,4 +87,7 @@ Las tres grabaciones enlazadas corresponden a mis propias pruebas con Blob Opera
 He utilizado ChatGPT y Codex para explorar posibles temas, localizar fuentes, organizar mis notas y revisar la estructura y el formato Markdown. 
 
 ## Licencia
-He elegido Creative Commons BY-SA 4.0, ya que me permite compartir y adaptar tu texto, incluso con fines comerciales, siempre que se reconozca tu autoría y las adaptaciones se compartan bajo la misma licencia.
+
+© 2026 Ana Soledad Martínez Calero.
+
+El texto original de este ensayo se distribuye bajo una licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
