@@ -25,7 +25,7 @@ Al pulsar el botón de grabación cambió mi forma de jugar. Hasta entonces me h
 
 **Mi grabación**
 
-- [Primera prueba de Blob Opera (vídeo)](videos/blob-opera.mp4)
+https://github.com/user-attachments/assets/e32c817e-a236-4387-b779-73aee76f77a9
 
 ### ¿Qué parte de la música controlo yo?
 
