@@ -19,6 +19,10 @@ También exploré los escenarios de Ciudad del Cabo, París y Londres. Me fijé 
 
 Al pulsar el botón de grabación cambió mi forma de jugar. Hasta entonces me había dedicado a averiguar cómo reaccionaba cada personaje. A partir de ese momento empecé a elegir los movimientos para intentar crear una pequeña melodía que me gustara.
 
+<img src="img/Blob_opera_londres.png" alt="Los cuatro personajes de Blob Opera en el escenario de Londres" width="420">
+
+*Figura 1. Blob Opera en Londres. Captura propia durante la prueba.*
+
 **Mis grabaciones**
 
 - [Primera prueba de Blob Opera](https://g.co/arts/gnL77izHyzQmskD57)
@@ -54,6 +58,10 @@ Para probar la aplicación fui a un parque cercano a casa que reúne una gran va
 En otras ocasiones, la aplicación solo llegó a proponer una familia o una clase y me sugirió acercarme o cambiar de ángulo. Por lo general, obtenía resultados más precisos cuando conseguía enfocar bien la planta. Aun así, recuerdo que al fotografiar una piña en un pinar me pareció que había identificado una rana. Ese resultado me hizo dudar de la identificación, por muy concreta que pareciera.
 
 Muchas plantas del parque estaban sin florecer. Me pregunté hasta qué punto eso dificultaba la identificación y pensé que sería útil poder comparar fotografías de una misma especie en distintas estaciones.
+
+<img src="img/flor1.jpeg" alt="Seek avisa de que la planta Cinco Negritos ya había sido observada" width="280">
+
+*Figura 2. Aviso de Seek al volver a observar una especie. Captura propia durante la prueba.*
 
 ### De la fotografía a la consulta
 
