@@ -23,11 +23,9 @@ Al pulsar el botón de grabación cambió mi forma de jugar. Hasta entonces me h
 
 *Figura 1. Blob Opera en Londres. Captura propia durante la prueba.*
 
-**Mis grabaciones**
+**Mi grabación**
 
-- [Primera prueba de Blob Opera](https://g.co/arts/gnL77izHyzQmskD57)
-- [Segunda prueba de Blob Opera · Escenario de Londres](https://g.co/arts/YQtBpUvXPucBTTd58)
-- [Tercera prueba de Blob Opera](https://g.co/arts/qD1VqY3N5a6FUsJE7)
+- [Primera prueba de Blob Opera (vídeo)](videos/blob-opera.mp4)
 
 ### ¿Qué parte de la música controlo yo?
 
@@ -92,7 +90,7 @@ Esta experiencia me ayudó a entender la hibridación que plantea Manovich (2013
 - Google Arts & Culture. (2021). [The Blob Opera world tour starts at Google I/O](https://blog.google/company-news/outreach-and-initiatives/arts-culture/story-behind-blob-opera-world-tour/).
 - iNaturalist. (s. f.). [Seek by iNaturalist](https://www.inaturalist.org/pages/seek_app).
 
-Las tres grabaciones enlazadas corresponden a mis propias pruebas con Blob Opera.
+La grabación de vídeo corresponde a una prueba propia con Blob Opera.
 
 ## Uso de IA
 
