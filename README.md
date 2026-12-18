@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/e32c817e-a236-4387-b779-73aee76f77a9
 
 En el capítulo 3 de *El software toma el mando*, Manovich (2013) distingue la presentación conjunta de distintos medios de la hibridación de sus técnicas e interfaces. En Blob Opera encontré una forma de entender esa diferencia al comparar dos acciones que podía realizar en el mismo escenario.
 
-Cuando elegía una canción del repertorio, podía ver a los personajes animados y escuchar sus voces, algo que también podría experimentar al reproducir un vídeo. Al estirar a la soprano, en cambio, utilizaba la deformación de su cuerpo para controlar la altura de la nota. Al mover el personaje con el ratón, podía controlar directamente la altura de su voz y crear diferentes sonidos.
+Cuando elegía una canción del repertorio, podía ver a los personajes animados y escuchar sus voces, algo que también podría experimentar al reproducir un vídeo. Al estirar a la soprano, en cambio, utilizaba la deformación de su cuerpo para controlar la altura de la nota. De esta manera, el propio personaje animado se convertía en un instrumento musical interactivo.
 
 Me llamó la atención que los personajes siguieran rebotando durante algunos silencios. Ese detalle me ayudó a distinguir el movimiento que da expresividad a la animación del gesto que me permite intervenir en la música. La hibridación se aprecia en esa posibilidad de interpretar una melodía manipulando una figura animada.
 
