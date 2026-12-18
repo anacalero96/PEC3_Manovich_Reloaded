@@ -71,6 +71,10 @@ En Seek, el encuadre determina qué información recibe el sistema de reconocimi
 
 También descubrí que cada hallazgo podía contar como progreso en un juego. Al registrar el nopal de Castilla apareció una insignia de plata por haber encontrado cinco plantas. Para entonces ya llevaba un rato explorando el parque por curiosidad. Mientras yo buscaba nombres para las plantas que veía, la aplicación iba contando mis descubrimientos.
 
+<img src="img/flor2.jpeg" alt="Identificación del nopal de Castilla e insignia de plata por descubrir cinco plantas en Seek" width="280">
+
+*Figura 3. Identificación del nopal de Castilla y obtención de la insignia de plata por descubrir cinco plantas. Captura propia durante la prueba.*
+
 ## Reflexión final
 
 Al empezar este ensayo me preguntaba qué cambia cuando una imagen se convierte en una herramienta con la que podemos actuar. Para mí, la respuesta está en lo que hacía después de escuchar una nota o de recibir una identificación.
